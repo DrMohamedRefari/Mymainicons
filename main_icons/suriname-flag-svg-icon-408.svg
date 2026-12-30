@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="r">
+<path transform="matrix(1,0,0,-1,0,400)" d="M41.574 163.734H357.018V237.32399H41.574Z" fill="#c0003b"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="w">
+<path transform="matrix(1,0,0,-1,0,400)" d="M41.574 145.323H357.018V163.734H41.574Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="w">
+<path transform="matrix(1,0,0,-1,0,400)" d="M41.574 237.324H357.018V255.72602H41.574Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="g">
+<path transform="matrix(1,0,0,-1,0,400)" d="M41.574 255.727H357.018V292.523H41.574Z" fill="#2f742e"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="g">
+<path transform="matrix(1,0,0,-1,0,400)" d="M41.574 108.527H357.018V145.323H41.574Z" fill="#2f742e"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="star">
+<path transform="matrix(1,0,0,-1,221.5303,233.4668)" d="M0 0-22.275 16.209-44.569 .037-36.033 26.214-58.281 42.413-30.756 42.403-22.219 68.561-13.749 42.376H13.795L-8.499 26.194Z" fill="#f5cd28"/>
+</g>
+</svg>

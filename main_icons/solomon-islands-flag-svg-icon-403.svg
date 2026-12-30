@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,400)" d="M0 400H400V0H0Z"/>
+</clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="y">
+<path transform="matrix(1,0,0,-1,40.855,292.626)" d="M0 0V0H16.042L318.882 176.671V186.024Z" fill="#f3d02f"/>
+<path transform="matrix(1,0,0,-1,343.6855,106.60211)" d="M0 0-302.831-176.643V-186.024L16.052 0Z" fill="#f3d02f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="b">
+<path transform="matrix(1,0,0,-1,40.855,106.60211)" d="M0 0V-176.643L302.831 0Z" fill="#2d4db6"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="g">
+<path transform="matrix(1,0,0,-1,56.8975,292.626)" d="M0 0H302.84V176.671Z" fill="#325d37"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="stars">
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,359.7373,106.60211)" d="M0 0Z" fill="#325d37"/>
+<path transform="matrix(1,0,0,-1,359.7373,106.60211)" d="M0 0Z" fill="#2d4db6"/>
+</g>
+<path transform="matrix(1,0,0,-1,96.6465,148.0117)" d="M0 0-4.918-15.189 2.663-17.657Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,96.6465,148.0117)" d="M0 0 4.927-15.189-2.644-17.657Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,111.8267,159.0254)" d="M0 0H-15.959V-7.998Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,111.8267,159.0254)" d="M0 0-12.916-9.39-17.583-2.95Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,81.4858,159.0254)" d="M0 0 12.906-9.39 17.592-2.95Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,81.4858,159.0254)" d="M0 0H15.949V-7.998Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,106.0366,176.8867)" d="M0 0-4.936 15.18-12.526 12.712Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,106.0366,176.8867)" d="M0 0-12.916 9.381-8.221 15.829Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,87.2935,176.8867)" d="M0 0 12.888 9.381 8.212 15.829Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,87.2935,176.8867)" d="M0 0 4.927 15.18 12.508 12.712Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,125.9478,177.3501)" d="M0 0-4.908-15.161 2.682-17.629Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,125.9478,177.3501)" d="M0 0 4.936-15.161-2.634-17.629Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,141.1279,188.3638)" d="M0 0H-15.941V-7.971Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,141.1279,188.3638)" d="M0 0-12.888-9.39-17.583-2.923Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,110.8145,188.3638)" d="M0 0 12.888-9.39 17.583-2.923Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,110.8145,188.3638)" d="M0 0H15.932V-7.971Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,135.3379,206.1885)" d="M0 0-4.927 15.18-12.526 12.694Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,135.3379,206.1885)" d="M0 0-12.916 9.381-8.22 15.811Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,116.5952,206.1885)" d="M0 0 12.897 9.381 8.212 15.811Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,116.5952,206.1885)" d="M0 0 4.937 15.18 12.507 12.694Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,67.3364,177.3501)" d="M0 0-4.927-15.161 2.663-17.629Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,67.3364,177.3501)" d="M0 0 4.936-15.161-2.645-17.629Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,82.4976,188.3638)" d="M0 0H-15.941V-7.971Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,82.4976,188.3638)" d="M0 0-12.888-9.39-17.583-2.923Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,52.166,188.3638)" d="M0 0 12.924-9.39 17.61-2.923Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,52.166,188.3638)" d="M0 0H15.95V-7.971Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,76.6978,206.1885)" d="M0 0-4.908 15.18-12.498 12.694Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,76.6978,206.1885)" d="M0 0-12.887 9.381-8.193 15.811Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,57.9834,206.1885)" d="M0 0 12.869 9.381 8.193 15.811Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,57.9834,206.1885)" d="M0 0 4.918 15.18 12.488 12.694Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,67.3364,118.70169)" d="M0 0-4.927-15.188 2.663-17.657Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,67.3364,118.70169)" d="M0 0 4.936-15.188-2.645-17.657Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,82.4976,129.71439)" d="M0 0H-15.941V-7.998Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,82.4976,129.71439)" d="M0 0-12.888-9.39-17.583-2.914Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,52.166,129.71439)" d="M0 0 12.924-9.39 17.61-2.914Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,52.166,129.71439)" d="M0 0H15.95V-7.998Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,76.6978,147.5757)" d="M0 0-4.908 15.179-12.498 12.712Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,76.6978,147.5757)" d="M0 0-12.887 9.381-8.193 15.829Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,57.9834,147.5757)" d="M0 0 12.869 9.381 8.193 15.829Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,57.9834,147.5757)" d="M0 0 4.918 15.179 12.488 12.712Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,125.9478,118.70169)" d="M0 0-4.908-15.188 2.682-17.657Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,125.9478,118.70169)" d="M0 0 4.936-15.188-2.634-17.657Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,141.1279,129.71439)" d="M0 0H-15.941V-7.998Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,141.1279,129.71439)" d="M0 0-12.888-9.39-17.583-2.914Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,110.8145,129.71439)" d="M0 0 12.888-9.39 17.583-2.914Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,110.8145,129.71439)" d="M0 0H15.932V-7.998Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,135.3379,147.5757)" d="M0 0-4.927 15.179-12.526 12.712Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,135.3379,147.5757)" d="M0 0-12.916 9.381-8.22 15.829Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,116.5952,147.5757)" d="M0 0 12.897 9.381 8.212 15.829Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,116.5952,147.5757)" d="M0 0 4.937 15.179 12.507 12.712Z" fill="#ffffff"/>
+</g>
+</svg>

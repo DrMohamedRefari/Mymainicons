@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#050C0C;}
+</style>
+<g id="_x3C_Group_x3E__27_">
+	<g>
+		<g>
+			<rect x="123" y="419.5" class="st0" width="22" height="39"/>
+			<rect x="123" y="53.5" class="st0" width="22" height="39"/>
+			<rect x="245" y="419.5" class="st0" width="22" height="39"/>
+			<rect x="245" y="53.5" class="st0" width="22" height="39"/>
+			<rect x="367" y="419.5" class="st0" width="22" height="39"/>
+			<rect x="367" y="53.5" class="st0" width="22" height="39"/>
+		</g>
+	</g>
+	<g>
+		<path d="M195,358.5c-1.7,0-3.4-0.4-4.9-1.2c-3.7-1.9-6.1-5.7-6.1-9.8v-183c0-4.2,2.4-8,6.1-9.8c3.7-1.9,8.2-1.5,11.5,1l122,91.5    c2.8,2.1,4.4,5.3,4.4,8.8s-1.6,6.7-4.4,8.8l-122,91.5C199.7,357.8,197.3,358.5,195,358.5z M206,186.5v139l92.7-69.5L206,186.5z"/>
+	</g>
+	<path d="M471,31.5H41c-22.6,0-41,18.4-41,41v367c0,22.6,18.4,41,41,41h430c22.6,0,41-18.4,41-41v-367C512,49.9,493.6,31.5,471,31.5   z M22,114.5h468v283H22V114.5z M41,53.5h430c10.5,0,19,8.5,19,19v20H22v-20C22,62,30.5,53.5,41,53.5z M471,458.5H41   c-10.5,0-19-8.5-19-19v-20h468v20C490,450,481.5,458.5,471,458.5z"/>
+</g>
+</svg>

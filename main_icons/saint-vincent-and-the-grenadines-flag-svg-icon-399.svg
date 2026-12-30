@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="bg">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.021 106.679H359.979V293.32203H40.021Z" fill="#f3d02f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="black line">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.021 106.679H120.009998V293.32203H40.021Z" fill="#386fc2"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="green line">
+<path transform="matrix(1,0,0,-1,0,400)" d="M279.99 106.679H359.979V293.32203H279.99Z" fill="#429e61"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="green dots">
+<path transform="matrix(1,0,0,-1,182.5347,243.5801)" d="M0 0 17.465-34.884 34.912 0 17.465 34.856Z" fill="#429e61"/>
+<path transform="matrix(1,0,0,-1,204.3574,200.0005)" d="M0 0 17.445-34.875 34.855 0 17.445 34.856Z" fill="#429e61"/>
+<path transform="matrix(1,0,0,-1,160.7686,200.0005)" d="M0 0 17.41-34.875 34.875 0 17.41 34.856Z" fill="#429e61"/>
+</g>
+</svg>

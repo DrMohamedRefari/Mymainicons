@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="Layer 5">
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.979 106.644H360.021V293.357H39.979Z" fill="#22368f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="white line">
+<path transform="matrix(1,0,0,-1,360.0195,146.2402)" d="M0 0V-36.6L-320.04-144.149V-141.16Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="orange line">
+<path transform="matrix(1,0,0,-1,360.0195,109.64011)" d="M0 0V-36.6L-320.04-177.76V-174.76Z" fill="#ce731e"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="star">
+<path transform="matrix(1,0,0,-1,108.1147,232.6992)" d="M0 0-2.384 39.74-10.729 17.835-7.003 40.959-20.712 21.989-11.138 43.363-29.299 28.563-14.509 46.725-35.893 37.16-16.913 50.869-40.047 47.135-18.124 55.479-57.854 57.873-18.124 60.257-40.047 68.61-16.913 64.895-35.893 78.604-14.509 69.011-29.299 87.191-11.138 72.401-20.712 93.775-7.003 74.786-10.729 97.92-2.384 76.005 0 115.745 2.403 76.005 10.729 97.92 7.023 74.786 20.75 93.775 11.139 72.401 29.319 87.191 14.529 69.011 35.913 78.604 16.914 64.895 40.048 68.61 18.143 60.257 57.892 57.873 18.143 55.479 40.048 47.135 16.914 50.869 35.913 37.16 14.529 46.725 29.319 28.563 11.139 43.363 20.75 21.989 7.023 40.959 10.729 17.835 2.403 39.74Z" fill="#ffffff"/>
+</g>
+</svg>

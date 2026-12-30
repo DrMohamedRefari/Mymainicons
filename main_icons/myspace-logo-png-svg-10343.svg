@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 360 360" style="enable-background:new 0 0 360 360;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#507FA7;}
+	.st1{fill:#FFFFFF;}
+</style>
+<g>
+	<rect x="36" y="36" class="st0" width="288" height="288"/>
+	<g>
+		<path class="st1" d="M139.44,217.89H81.8v-48.15c0-15.92,12.9-28.82,28.82-28.82h0c15.92,0,28.82,12.9,28.82,28.82V217.89z"/>
+		<circle class="st1" cx="110.62" cy="118.13" r="20.08"/>
+	</g>
+	<g>
+		<path class="st1" d="M203.22,245.23h-73.53v-61.43c0-20.3,16.46-36.77,36.77-36.77h0c20.3,0,36.77,16.46,36.77,36.77V245.23z"/>
+		<circle class="st1" cx="166.46" cy="117.96" r="25.62"/>
+	</g>
+	<g>
+		<path class="st1" d="M279.04,272.8h-89.28v-74.59c0-24.65,19.99-44.64,44.64-44.64h0c24.65,0,44.64,19.99,44.64,44.64V272.8z"/>
+		<circle class="st1" cx="234.4" cy="118.27" r="31.1"/>
+	</g>
+</g>
+</svg>

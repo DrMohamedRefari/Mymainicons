@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="B">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.141 106.837H358.94V168.802H40.141Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="w">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.141 168.802H358.94V230.84H40.141Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="R">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.141 230.839H358.94V292.803H40.141Z" fill="#c0003b"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="g">
+<path transform="matrix(1,0,0,-1,40.1411,107.19629)" d="M0 0V-185.967L123.983-92.946Z" fill="#2f742e"/>
+</g>
+</svg>

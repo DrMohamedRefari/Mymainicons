@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="bg">
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.391 106.967H360.176V294.083H39.391Z" fill="#80a7d8"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="stars">
+<path transform="matrix(1,0,0,-1,347.3135,152.1475)" d="M0 0-9.223 6.336-18.443 0-14.916 10.22-24.138 16.539-12.732 16.53-9.223 26.76-5.676 16.53 5.712 16.539-3.51 10.22Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,318.6582,233.6689)" d="M0 0-9.222 6.338-18.462 0-14.935 10.229-24.155 16.539H-12.75L-9.222 26.76-5.693 16.539H5.73L-3.527 10.229Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,347.3135,215.207)" d="M0 0-9.223 6.338-18.443 0-14.916 10.22-24.138 16.53H-12.732L-9.223 26.75-5.676 16.53H5.712L-3.51 10.22Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,224.0693,274.3271)" d="M0 0-9.222 6.318-18.462 0-14.952 10.22-24.193 16.539-12.769 16.511-9.222 26.75-5.693 16.511 5.713 16.539-3.528 10.22Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,238.5742,209.5977)" d="M0 0 9.24-6.328 18.462 0 14.915-10.221 24.175-16.521H12.75L9.24-26.751 5.713-16.521H-5.713L3.527-10.221Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,272.25,163.0132)" d="M0 0 9.223-6.336 18.463 0 14.935-10.22 24.194-16.529 12.77-16.521 9.223-26.76 5.713-16.521-5.693-16.529 3.547-10.22Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,300.5693,153.3423)" d="M0 0 9.24-6.32 18.443 0 14.934-10.211 24.156-16.53 12.731-16.522 9.222-26.76 5.693-16.522-5.712-16.53 3.528-10.211Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,272.25,233.959)" d="M0 0 9.223-6.347 18.463 0 14.935-10.229 24.194-16.549 12.77-16.54 9.223-26.75 5.713-16.53-5.693-16.549 3.547-10.229Z" fill="#f3d02f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,238.5742,242.2197)" d="M0 0 9.24-6.318 18.462 0 14.915-10.211 24.175-16.521 12.75-16.511 9.24-26.741 5.713-16.511-5.713-16.521 3.527-10.211Z" fill="#f3d02f" fill-rule="evenodd"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="flag">
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.391 213.887H199.78299V294.083H39.391Z" fill="#1b257d"/>
+<path transform="matrix(1,0,0,-1,181.8437,105.91751)" d="M0 0-142.453-71.217V-80.196H-124.514L17.939-8.96V0Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,39.3911,105.91751)" d="M0 0V-8.96L142.453-80.196H160.392V-71.217L17.939 0Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,106.2021,105.91751)" d="M0 0V-26.723H-66.811V-53.464H0V-80.196H26.732V-53.464H93.581V-26.723H26.732V0Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,111.5591,105.91751)" d="M0 0V-32.071H-72.168V-48.106H0V-80.196H16.036V-48.106H88.224V-32.071H16.036V0Z" fill="#c0003b"/>
+<path transform="matrix(1,0,0,-1,134.3721,132.6401)" d="M0 0H11.947L65.411 26.723H53.445Z" fill="#c0003b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,39.3911,111.88129)" d="M0 0 41.535-20.759H53.445L0 5.964Z" fill="#c0003b"/>
+<path transform="matrix(1,0,0,-1,199.7827,186.1133)" d="M0 0V5.982L-41.516 26.731H-53.463Z" fill="#c0003b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,92.8364,159.3818)" d="M0 0-53.445-26.731H-41.498L11.965 0Z" fill="#c0003b"/>
+</g>
+</svg>

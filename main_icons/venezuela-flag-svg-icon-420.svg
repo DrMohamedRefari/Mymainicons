@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="y">
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.58 231.655H359.758V293.905H39.58Z" fill="#eed12f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="B">
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.58 169.395H359.758V231.656H39.58Z" fill="#242ea7"/>
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.58 169.395H359.758V231.656H39.58Z" fill="#242ea7"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="r">
+<path transform="matrix(1,0,0,-1,0,400)" d="M39.58 107.144H359.758V169.39499H39.58Z" fill="#bd0034"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Stars">
+<path transform="matrix(1,0,0,-1,185.7227,190.499)" d="M0 0 2.497 17.71 10.9 1.91-5.189 9.754 12.428 12.866Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,202.6963,188.5894)" d="M0 0 8.403 15.801 10.9-1.91-1.527 10.957 16.09 7.845Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,170.4443,198.1387)" d="M0 0-3.727 17.533 9.567 5.553-8.236 7.417 7.285 16.369Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,219.2988,192.5854)" d="M0 0 13.303 11.98 9.576-5.553 2.291 10.816 17.803 1.863Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,158.6685,210.5098)" d="M0 0-9.483 15.204 7.118 8.496-10.257 4.164 1.267 17.868Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,233.5332,202.0137)" d="M0 0 16.602 6.708 7.117-8.496 5.869 9.372 17.374-4.332Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,151.8496,226.1611)" d="M0 0-14.105 11.03 3.791 10.406-11.05 .372-4.929 17.206Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,243.6973,215.7549)" d="M0 0 17.878 .624 3.791-10.406 8.72 6.8 14.831-10.034Z" fill="#ffffff"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 360 360" style="enable-background:new 0 0 360 360;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#466CA3;}
+	.st1{fill:#FFFFFF;}
+</style>
+<g>
+	<rect x="38.8" y="38.8" class="st0" width="282.41" height="282.41"/>
+	<path class="st1" d="M97.79,113.32v30.36H61.92v72.53h60.25V113.32H97.79z M97.79,195.22h-11.2v-30.5h11.2V195.22z"/>
+	<g>
+		<rect x="132.51" y="143.54" class="st1" width="24.38" height="72.67"/>
+		<rect x="132.51" y="113.16" class="st1" width="24.38" height="21.76"/>
+	</g>
+	<path class="st1" d="M166.98,143.67v72.53h35.87v9.55H167.8v21.11h59.43V143.67H166.98z M202.85,195.21h-11.2v-30.5h11.2V195.21z"/>
+	<path class="st1" d="M237.13,143.66v72.52H273v9.55h-35.05v21.11h59.43V143.66H237.13z M273,195.2h-11.2v-30.5H273V195.2z"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,400)" d="M0 400H400V0H0Z"/>
+</clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="R">
+<path transform="matrix(1,0,0,-1,0,400)" d="M55.995 116.353H344.597V284.737H55.995Z" fill="#d00027"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Moon">
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,140.1709,157.3506)" d="M0 0C23.244 0 42.104-18.844 42.104-42.087 42.104-65.332 23.244-84.176 0-84.176-23.235-84.176-42.071-65.332-42.071-42.087-42.071-18.844-23.235 0 0 0" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,150.6924,165.748)" d="M0 0C18.618 0 33.674-15.115 33.674-33.69 33.674-52.299 18.618-67.381 0-67.381-18.592-67.381-33.673-52.299-33.673-33.69-33.673-15.115-18.592 0 0 0" fill="#d00027"/>
+</g>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="star">
+<path transform="matrix(1,0,0,-1,175.7505,199.438)" d="M0 0 19.986-6.516 23.236 3.526Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,175.7505,199.438)" d="M0 0 19.986 6.483 23.236-3.527Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,190.2783,179.4189)" d="M0 0V-21.06H10.522Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,190.2783,179.4189)" d="M0 0 12.361-17.03 3.872-23.21Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,190.2783,219.4912)" d="M0 0 12.361 17.063 3.872 23.244Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,190.2783,219.4912)" d="M0 0V21.095H10.522Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,213.7988,187.1104)" d="M0 0-19.985-6.449-16.736-16.459Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,213.7988,187.1104)" d="M0 0-12.36-16.997-20.884-10.816Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,213.7988,211.832)" d="M0 0-12.36 17.029-20.884 10.849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,213.7988,211.832)" d="M0 0-19.985 6.516-16.736 16.525Z" fill="#ffffff"/>
+</g>
+</svg>

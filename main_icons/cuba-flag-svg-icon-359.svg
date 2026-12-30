@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="bg">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40 106.666H360V293.333H40Z" fill="#2f3c85"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="2 white">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40 143.938H360V181.21H40Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="1 white">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40 218.79H360V256.05299H40Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="red">
+<path transform="matrix(1,0,0,-1,40,106.666507)" d="M0 0V-186.667L161.397-93.492Z" fill="#d80031"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="star">
+<path transform="matrix(1,0,0,-1,93.8926,168.8823)" d="M0 0-9.628-29.47 5.121-34.275Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,93.8926,168.8823)" d="M0 0 9.33-29.47-5.419-34.275Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,123.4082,190.54)" d="M0 0H-31.024V-15.317Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,123.4082,190.54)" d="M0 0-25.289-18.025-34.32-5.699Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,64.0972,190.54)" d="M0 0 25.289-18.025 34.32-5.699Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,64.0972,190.54)" d="M0 0H31.322V-15.317Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,111.9746,225.0928)" d="M0 0-9.646 29.44-24.395 24.636Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,111.9746,225.0928)" d="M0 0-24.973 18.323-15.978 30.661Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,75.5313,225.0928)" d="M0 0 24.991 18.323 15.958 30.661Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,75.5313,225.0928)" d="M0 0 9.628 29.44 24.395 24.636Z" fill="#ffffff" fill-rule="evenodd"/>
+</g>
+</svg>

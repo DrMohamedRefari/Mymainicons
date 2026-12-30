@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="Red">
+<path transform="matrix(1,0,0,-1,129.0718,111.81741)" d="M0 0-80.472-96.56V-112.664L-72.402-120.682-80.472-128.77V-144.839L-72.402-152.927-80.472-160.944V-177.049H222.981V-160.944L214.947-152.927 222.981-144.839V-128.77L214.947-120.682 222.981-112.664V-96.56L214.947-88.506 222.981-80.524V-64.42L214.947-56.368 222.981-48.314V-32.21L214.947-24.158 222.981-16.104V0Z" fill="#ae0037"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="W">
+<path transform="matrix(1,0,0,-1,129.0718,127.921909)" d="M0 0-80.472-64.42V-80.455H222.981V-64.42H0L-16.104-48.315H222.981V-32.21H-16.104V-16.105H222.981V0ZM-80.472-112.665H222.981V-96.56H-80.472ZM-80.472-144.84H222.981V-128.735H-80.472Z" fill="#ffffff"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="BB">
+<path transform="matrix(1,0,0,-1,0,400)" d="M48.6 207.658H129.07199V288.182H48.6Z" fill="#192967"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Star">
+<path transform="matrix(1,0,0,-1,88.8447,127.921909)" d="M0 0-7.47-22.992 6.305-27.442Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,88.8447,127.921909)" d="M0 0 7.452-22.992-6.322-27.442Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,111.8018,144.6274)" d="M0 0H-24.123V-14.481Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,111.8018,144.6274)" d="M0 0-19.531-14.163-28.025-2.472Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,103.0073,171.6108)" d="M0 0-7.435 22.957-21.208 18.507Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,103.0073,171.6108)" d="M0 0-19.495 14.198-11.001 25.923Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,74.6641,171.6108)" d="M0 0 19.496 14.198 11.002 25.923Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,74.6641,171.6108)" d="M0 0 7.435 22.957 21.244 18.507Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,65.8706,144.6274)" d="M0 0 19.548-14.163 28.06-2.472Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,65.8706,144.6274)" d="M0 0H24.158V-14.481Z" fill="#ffffff"/>
+</g>
+</svg>

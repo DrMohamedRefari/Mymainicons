@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 360 360" style="enable-background:new 0 0 360 360;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#009E6C;}
+	.st1{fill:#FFFFFF;}
+</style>
+<g>
+	<rect x="36" y="36" class="st0" width="288" height="288"/>
+	<polygon class="st1" points="264.65,281.13 95.35,281.13 137.68,180.36 180,79.58 222.32,180.36  "/>
+	<rect x="169.55" y="195.03" class="st0" width="22.71" height="88.35"/>
+	
+		<rect x="183.18" y="232.75" transform="matrix(0.8848 -0.466 0.466 0.8848 -86.8386 122.9458)" class="st0" width="44.04" height="8.65"/>
+	
+		<rect x="176.12" y="216.15" transform="matrix(0.8496 -0.5274 0.5274 0.8496 -87.0484 135.6651)" class="st0" width="36.51" height="8.65"/>
+	
+		<rect x="148.76" y="227.07" transform="matrix(0.8074 0.59 -0.59 0.8074 168.6918 -53.9755)" class="st0" width="36.51" height="8.65"/>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<g inkscape:groupmode="layer" inkscape:label="r">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.665 107.19H360.176V293.581H40.665Z" fill="#bc0030"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="b">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40.665 208.219H211.362V293.582H40.665Z" fill="#1c2a7d"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="stars">
+<path transform="matrix(1,0,0,-1,126.0176,165.6675)" d="M0 0 7.335-22.544-11.843-8.627H11.863L-7.334-22.544Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,99.9399,131.31589)" d="M0 0 5.857-18.053-9.483-6.888H9.492L-5.875-18.053Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,152.6904,127.782718)" d="M0 0 5.494-16.902-8.879-6.442H8.887L-5.495-16.902Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,126.0176,109.997989)" d="M0 0 5.857-18.017-9.473-6.88H9.474L-5.856-18.017Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,139.0513,149.6855)" d="M0 0 3.691-11.268-5.921-4.305H5.922L-3.662-11.268Z" fill="#ffffff"/>
+</g>
+</svg>

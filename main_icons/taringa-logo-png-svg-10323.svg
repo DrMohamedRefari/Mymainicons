@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 360 360" style="enable-background:new 0 0 360 360;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#3762EF;}
+	.st1{fill:#F8FAFB;}
+</style>
+<g>
+	<path class="st0" d="M306,324H54c-9.94,0-18-8.06-18-18V54c0-9.94,8.06-18,18-18h252c9.94,0,18,8.06,18,18v252   C324,315.94,315.94,324,306,324z"/>
+	<polygon class="st1" points="209.02,97.66 209.02,137.2 171.84,137.2 171.84,252.91 131.21,252.91 131.21,137.2 94.04,137.2    94.04,97.66  "/>
+	<rect x="224.98" y="97.66" class="st1" width="40.26" height="104.46"/>
+	<rect x="224.98" y="209.68" class="st1" width="40.26" height="40.26"/>
+</g>
+</svg>

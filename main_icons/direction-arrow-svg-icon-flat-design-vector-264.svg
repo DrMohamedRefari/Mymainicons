@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_2" data-name="Layer 2" viewBox="0 0 328.38 328.38">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #0f172a;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 20px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <polygon class="cls-1" points="114.87 169.64 208.82 169.64 208.82 246.74 254.77 246.74 254.77 124.45 114.92 124.45 114.87 124.45 114.87 100.84 46.16 146.89 114.92 192.16 114.87 169.64"/>
+      <circle class="cls-2" cx="164.19" cy="164.19" r="154.19" transform="translate(-68.01 164.19) rotate(-45)"/>
+    </g>
+  </g>
+</svg>

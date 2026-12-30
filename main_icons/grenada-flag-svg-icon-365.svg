@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="400" height="400" viewBox="0 0 400 400">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,400)" d="M0 400H400V0H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40 106.671H360V293.329H40Z"/>
+</clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="red">
+<path transform="matrix(1,0,0,-1,0,400)" d="M40 106.671H360V293.329H40Z" fill="#bc0030"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="2 line star">
+<path transform="matrix(1,0,0,-1,126.2393,276.5225)" d="M0 0H8.808L11.545 8.39 14.245 0H23.053L15.939-5.178 18.659-13.557 11.545-8.38 4.394-13.557 7.076-5.178Z" fill="#f3d02f"/>
+<path transform="matrix(1,0,0,-1,188.4551,276.5225)" d="M0 0H8.808L11.545 8.39 14.283 0H23.091L15.939-5.178 18.659-13.557 11.545-8.38 4.395-13.557 7.114-5.178Z" fill="#f3d02f"/>
+<path transform="matrix(1,0,0,-1,250.6709,276.5225)" d="M0 0H8.809L11.546 8.39 14.283 0H23.091L15.978-5.178 18.659-13.557 11.546-8.38 4.432-13.557 7.113-5.178Z" fill="#f3d02f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="1 line star">
+<path transform="matrix(1,0,0,-1,126.2393,115.99219)" d="M0 0H8.808L11.545 8.39 14.245 0H23.053L15.939-5.177 18.659-13.557 11.545-8.379 4.394-13.557 7.076-5.177Z" fill="#f3d02f"/>
+<path transform="matrix(1,0,0,-1,188.4551,115.99219)" d="M0 0H8.808L11.545 8.39 14.283 0H23.091L15.939-5.177 18.659-13.557 11.545-8.379 4.395-13.557 7.114-5.177Z" fill="#f3d02f"/>
+<path transform="matrix(1,0,0,-1,250.6709,115.99219)" d="M0 0H8.809L11.546 8.39 14.283 0H23.091L15.978-5.177 18.659-13.557 11.546-8.379 4.432-13.557 7.113-5.177Z" fill="#f3d02f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="green">
+<path transform="matrix(1,0,0,-1,0,400)" d="M70.559 267.192H329.405V132.79799H70.559Z" fill="#347b5e"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="2 yellow">
+<path transform="matrix(1,0,0,-1,70.5591,267.2021)" d="M0 0 129.441 67.197 258.846 0Z" fill="#f3d02f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="1 yellow">
+<path transform="matrix(1,0,0,-1,70.5591,132.8081)" d="M0 0 129.441-67.197 258.846 0Z" fill="#f3d02f"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="icon">
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,86.5928,200.2563)" d="M0 0C2.793-5.223 8.269-10.903 13.036-12.895 13.091-7.607 11.192-.792 8.64 4.618Z" fill="#bc0030"/>
+<path transform="matrix(1,0,0,-1,81.8628,182.3423)" d="M0 0C4.041-8.472-10.54-28.677 13.78-33.408 10.745-29.311 8.845-22.56 9.572-17.131 14.656-19.078 20.037-24.757 22.178-29.116 28.547-5.996 5.866-7.393 0 0" fill="#f3d02f"/>
+</g>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="big star">
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,222.3652,200.0049)" d="M0 0C0 12.374-10.019 22.412-22.365 22.412-34.748 22.412-44.767 12.374-44.767 0-44.767-12.375-34.748-22.411-22.365-22.411-10.019-22.411 0-12.375 0 0" fill="#bc0030"/>
+<path transform="matrix(1,0,0,-1,180.4663,193.6548)" d="M0 0H14.897L19.534 14.181 24.133 0H39.068L27.001-8.771 31.601-22.96 19.534-14.199 7.43-22.96 12.067-8.771Z" fill="#f3d02f"/>
+</g>
+</g>
+</svg>

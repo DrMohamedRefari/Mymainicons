@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_2" data-name="Layer 2" viewBox="0 0 238.36 238.36">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 20px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #0f172a;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2 {
+        stroke-width: 12px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-1" d="M55.49,10v27.3M182.87,10v27.3M10,201.07V64.59c0-15.04,12.25-27.3,27.3-27.3h163.77c15.05,0,27.3,12.25,27.3,27.3v136.48M10,201.07c0,15.04,12.25,27.3,27.3,27.3h163.77c15.05,0,27.3-12.25,27.3-27.3M10,201.07v-90.98c0-15.04,12.25-27.3,27.3-27.3h163.77c15.05,0,27.3,12.25,27.3,27.3v90.98"/>
+      <polyline class="cls-2" points="78.35 149.84 102.88 176.16 155.15 124.34"/>
+    </g>
+  </g>
+</svg>
